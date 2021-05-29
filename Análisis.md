@@ -192,3 +192,6 @@ requerimientos establecidos.
 
 18/09/2021	Presentación de versión del documento de la visión de este	2
 22/12/2021	Presentación de desarrollo y modelo del proyecto.	3
+
+
+**Diagrama de Flujo**
