@@ -192,7 +192,3 @@ requerimientos establecidos.
 
 18/09/2021	Presentación de versión del documento de la visión de este	2
 22/12/2021	Presentación de desarrollo y modelo del proyecto.	3
-
-
-**Diagrama de Flujo**
- [Flujos](https://github.com/JonatanR97/Proyecto_Analisis_De_Sistemas/issues/18#issuecomment-848838288)
