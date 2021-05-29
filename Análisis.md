@@ -195,3 +195,4 @@ requerimientos establecidos.
 
 
 **Diagrama de Flujo**
+ [Flujos](https://github.com/JonatanR97/Proyecto_Analisis_De_Sistemas/issues/18#issuecomment-848838288)
